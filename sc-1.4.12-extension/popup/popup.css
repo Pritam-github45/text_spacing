@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  width: 280px;
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #14161f;
+  color: #e7e9ee;
+}
+.wrap { padding: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: #4fc3f7; box-shadow: 0 0 8px #4fc3f7; }
+.title { font-weight: 700; font-size: 14px; }
+.subtitle { font-size: 11px; color: #9aa1b1; }
+.desc { font-size: 12px; line-height: 1.5; color: #cfd3dd; margin: 0 0 14px; }
+
+.primary-btn {
+  width: 100%;
+  background: #3d5afe;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.primary-btn:hover { background: #536dfe; }
+
+.status {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #9aa1b1;
+  background: #1c2030;
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+.settings { margin-top: 14px; }
+.settings-title { font-size: 11px; font-weight: 700; color: #9aa1b1; margin-bottom: 6px; }
+.settings ul { margin: 0; padding-left: 16px; font-size: 11px; line-height: 1.6; color: #cfd3dd; }
+
+.footer { margin-top: 14px; font-size: 10px; color: #666e82; text-align: center; }

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Text Spacing Auditor</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <div class="title">Text Spacing Auditor</div>
+        <div class="subtitle">WCAG 2.1 &middot; SC 1.4.12</div>
+      </div>
+    </div>
+
+    <p class="desc">
+      Automatically injects the required text-spacing values and audits the
+      current page for content loss, exactly as SC 1.4.12 requires.
+    </p>
+
+    <button id="toggle-btn" class="primary-btn">Open Sidebar</button>
+
+    <div class="status" id="status">Not yet analyzed on this page.</div>
+
+    <div class="settings">
+      <div class="settings-title">Spacing applied when enabled</div>
+      <ul>
+        <li>line-height: 1.5</li>
+        <li>paragraph spacing: 2em</li>
+        <li>letter-spacing: 0.12em</li>
+        <li>word-spacing: 0.16em</li>
+      </ul>
+    </div>
+
+    <div class="footer">Runs entirely locally &middot; no data leaves your browser.</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+{
+  "manifest_version": 3,
+  "name": "WCAG 1.4.12 Text Spacing Auditor",
+  "version": "1.0.0",
+  "description": "Automated WCAG 2.1 SC 1.4.12 (Text Spacing) accessibility auditing with live highlighting, a dockable sidebar, and multi-format reporting.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "downloads"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": [
+        "content/lib/html2canvas.min.js",
+        "content/lib/jspdf.umd.min.js",
+        "content/lib/xlsx.full.min.js",
+        "content/utils/xpath.js",
+        "content/utils/selector.js",
+        "content/utils/dom-utils.js",
+        "content/utils/screenshot.js",
+        "content/detectors/base-detector.js",
+        "content/detectors/hidden-text.js",
+        "content/detectors/overlap.js",
+        "content/detectors/fixed-height-container.js",
+        "content/detectors/horizontal-overflow.js",
+        "content/detectors/button-clipping.js",
+        "content/detectors/link-clipping.js",
+        "content/detectors/form-layout.js",
+        "content/detectors/table-layout.js",
+        "content/detectors/card-layout.js",
+        "content/detectors/modal.js",
+        "content/detectors/accordion.js",
+        "content/detectors/navigation.js",
+        "content/detectors/tooltip.js",
+        "content/detectors/toast.js",
+        "content/detectors/reading-order.js",
+        "content/detectors/overflow-audit.js",
+        "content/detectors/height-restriction-audit.js",
+        "content/highlighter/highlighter.js",
+        "content/export/export-utils.js",
+        "content/export/export-json.js",
+        "content/export/export-csv.js",
+        "content/export/export-html.js",
+        "content/export/export-pdf.js",
+        "content/export/export-xlsx.js",
+        "content/sidebar/sidebar.js",
+        "content/spacing.js",
+        "content/content.js"
+      ],
+      "css": ["content/sidebar/sidebar.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["content/sidebar/*", "icons/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
